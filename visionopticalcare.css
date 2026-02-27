@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background: #ffffff;
+    padding: 15px 0;
+    border-bottom: 3px solid #1d4f91;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    font-size: 30px;
+    color: #1d4f91;
+}
+
+.logo h2 {
+    color: #1d4f91;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #555;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-icons input {
+    padding: 6px;
+}
+
+.menu-btn {
+    background: #1d4f91;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: url('https://www.zeiss.com/content/dam/vis-b2c/reference-master/images/better-vision/health-prevention/why-good-opticians-take-time-with-their-patients/zeiss-why-good-opticians-take-time-with-their-patients-h.jpg/_jcr_content/renditions/original.image_file.1920.1080.0,100,1920,1180.file/zeiss-why-good-opticians-take-time-with-their-patients-h.jpg') center/cover no-repeat;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+
+/* QUICK BUTTONS */
+.quick-actions {
+    display: flex;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 15px;
+    background: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    color: #1d4f91;
+    font-weight: bold;
+    border: 2px solid #1d4f91;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    background: #1d4f91;
+    color: white;
+}
+
+.highlight {
+    background: #1d4f91;
+    color: white;
+}
+
+/* INFO SECTION */
+.info-section {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.why, .reviews {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.why ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.why li {
+    margin-bottom: 10px;
+}
+
+.reviews .stars {
+    color: gold;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #1d4f91;
+    color: white;
+    padding: 15px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+/* APPOINTMENT PAGE */
+
+.appointment-container {
+    height: 100vh;
+    background: linear-gradient(to right, #1d4f91, #4a7bd1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.appointment-box {
+    background: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.appointment-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1d4f91;
+}
+
+.appointment-box p {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #1d4f91;
+    outline: none;
+}
+.btn-primary{
+    width: 100%;
+    padding: 12px;
+    background: #1d4f91;
+    color: white;
+    border: 2px solid #1d4f91;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    text-decoration: none;
+}
+
+/* HOVER EFFECT */
+.btn-primary:hover {
+    background: #ffffff;
+    color: #163b6d;
+    border: 2px solid #163b6d;
+    box-shadow: 0 0 10px rgba(22, 59, 109, 0.4);
+}
